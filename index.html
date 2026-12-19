@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucía Hernández Casado · Ingeniería de datos</title>
+<meta name="description" content="Lucía Hernández Casado, estudiante de Ingeniería y Sistemas de Datos en la ETSIT-UPM. Currículum, videocurrículum y contacto.">
+<meta property="og:title" content="Lucía Hernández Casado · Ingeniería de datos">
+<meta property="og:description" content="Que respondan los datos. Que decidan las personas.">
+<meta property="og:image" content="assets/foto.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23e4572e'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' fill='%23fff8ec' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* =========================================================
+   CONFIGURACIÓN
+   ========================================================= */
+const CONFIG = {
+  video: "assets/videocv.mp4",
+  linkedin: "https://www.linkedin.com/in/luciahernandezc",
+  email: "luhernandezcasado@gmail.com",
+  github: "https://github.com/luciahernandezc" 
+};
+</script>
+<style>
+:root{
+  --cream:#fff8ec; --paper:#fffdf7; --ink:#1d2430; --muted:#5f6670;
+  --tomato:#e4572e; --tomato2:#c8431d; --mustard:#f4b740; --navy:#1f4565; --mint:#9fd3c1; --line:#ecdcc4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.015em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;position:relative}
+section{padding:96px 0;position:relative}
+.hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700}
+.course{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700;font-size:1.7rem;color:var(--tomato);line-height:1}
+h2{font-size:clamp(2.2rem,4.6vw,3.3rem);line-height:1.05;margin:4px 0 30px}
+.sticker{display:inline-block;font-family:Caveat,cursive;font-weight:700;font-size:1.35rem;line-height:1;padding:10px 16px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.15)}
+
+/* mantel de cuadros */
+.gingham{background-color:#fff;background-image:
+  linear-gradient(90deg,rgba(228,87,46,.55) 50%,transparent 50%),
+  linear-gradient(rgba(228,87,46,.55) 50%,transparent 50%);background-size:44px 44px}
+
+/* nav tipo menú */
+header{position:relative;z-index:5;background:var(--navy);color:var(--cream)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:1.25rem;text-decoration:none}
+.brand span{color:var(--mustard)}
+nav a{margin-left:24px;text-decoration:none;font-size:.92rem;color:#d9e3ec}
+nav a b{font-family:Caveat,cursive;font-weight:700;color:var(--mustard);font-size:1.15rem;margin-right:4px}
+nav a:hover{color:#fff}
+
+/* portada */
+.hero{padding:64px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
+.card{background:var(--paper);border-radius:10px;padding:48px 46px;box-shadow:0 22px 50px rgba(120,40,10,.25);position:relative}
+.card .ribbon{position:absolute;top:-16px;left:40px;background:var(--mustard);color:var(--ink);font-weight:600;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:4px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:.98;color:var(--navy);margin:10px 0 16px}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--tomato)}
+.slogan{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.35rem;line-height:1.35}
+.slogan span{background:linear-gradient(transparent 60%,rgba(244,183,64,.55) 60%)}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 30px;border-top:2px dotted var(--line);border-bottom:2px dotted var(--line)}
+.meta div{padding:12px 10px 12px 0;font-size:.84rem;color:var(--muted);line-height:1.35}
+.meta b{display:block;color:var(--ink);font-size:.98rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:2px solid var(--navy);color:var(--navy);transition:.15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn.fill{background:var(--tomato);border-color:var(--tomato);color:#fff;box-shadow:0 6px 0 var(--tomato2)}
+.btn.fill:hover{box-shadow:0 8px 0 var(--tomato2)}
+
+/* polaroid */
+.polaroid{background:#fff;padding:14px 14px 58px;box-shadow:0 22px 46px rgba(0,0,0,.28);transform:rotate(3deg);position:relative;max-width:380px;justify-self:center}
+.polaroid img{width:100%;display:block}
+.polaroid .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:Caveat,cursive;font-weight:700;font-size:1.7rem;color:var(--navy)}
+.polaroid::before,.polaroid::after{content:"";position:absolute;width:110px;height:30px;background:rgba(244,183,64,.75);top:-14px}
+.polaroid::before{left:-18px;transform:rotate(-28deg)}
+.polaroid::after{right:-18px;transform:rotate(28deg)}
+.polaroid .sticker{position:absolute;right:-30px;bottom:70px;background:var(--mint);color:var(--ink);transform:rotate(-8deg)}
+
+/* sobre mí */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.about p{margin-bottom:1.05rem}
+.about p b{color:var(--navy)}
+.kitchen{background:var(--paper);border:2px dashed var(--tomato);border-radius:12px;padding:20px 22px;margin-top:8px;position:relative}
+.kitchen .hand{color:var(--tomato);font-size:1.6rem;display:block;line-height:1;margin-bottom:6px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fact{border-radius:14px;padding:20px;color:var(--ink)}
+.fact:nth-child(1){background:var(--mustard)}
+.fact:nth-child(2){background:var(--mint)}
+.fact:nth-child(3){background:#f8c9b8}
+.fact:nth-child(4){background:#c9d9ea}
+.fact b{display:block;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:2.1rem;line-height:1}
+.fact span{font-size:.88rem;line-height:1.35;display:block;margin-top:6px}
+
+/* receta */
+.recipe-sec{background:var(--mustard)}
+.recipe-sec .course{color:var(--navy)}
+.jars{display:grid;grid-template-columns:repeat(7,1fr);gap:16px;margin-bottom:44px}
+.jar{display:flex;flex-direction:column;align-items:center}
+.jar .lid{width:70%;height:14px;background:var(--navy);border-radius:4px 4px 2px 2px}
+.jar .body{width:100%;aspect-ratio:3/3.6;background:rgba(255,255,255,.55);border:2px solid rgba(29,36,48,.25);border-radius:10px 10px 18px 18px;display:flex;align-items:center;justify-content:center;padding:8px}
+.jar .label{background:var(--paper);border-radius:6px;padding:8px 6px;text-align:center;width:100%;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.jar .label b{display:block;font-family:Fraunces,Georgia,serif;font-size:1rem;color:var(--navy)}
+.jar .label small{display:block;font-size:.68rem;color:var(--muted);line-height:1.25}
+.notebook{background:var(--paper);border-radius:10px;padding:40px 44px 26px 86px;position:relative;box-shadow:0 18px 40px rgba(90,60,0,.2);
+  background-image:linear-gradient(90deg,transparent 64px,rgba(228,87,46,.45) 64px,rgba(228,87,46,.45) 66px,transparent 66px),
+  repeating-linear-gradient(transparent 0 33px,#e7ddca 33px 34px)}
+.notebook h3{font-size:1.6rem;color:var(--navy);margin-bottom:12px}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:4px 0 20px}
+.steps li::before{content:counter(s);position:absolute;left:-56px;top:-6px;font-family:Caveat,cursive;font-weight:700;font-size:2.6rem;color:var(--tomato)}
+.steps b{font-family:Fraunces,Georgia,serif;font-size:1.2rem;color:var(--navy);display:block}
+.steps span{color:var(--muted)}
+
+/* horno */
+.oven{background:var(--navy);color:var(--cream);border-radius:18px;padding:46px 50px;display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center;margin-top:44px;position:relative;overflow:hidden}
+.oven .hand{color:var(--mustard);font-size:1.9rem;line-height:1}
+.oven h3{font-size:2.5rem;line-height:1.05;margin-top:8px}
+.oven p{color:#d6dfe8;margin-bottom:.8rem}
+.oven p:last-child{margin:0}
+.oven .sticker{position:absolute;right:22px;top:18px;background:var(--tomato);color:#fff;transform:rotate(6deg);font-size:1.15rem}
+
+/* vídeo */
+.video{aspect-ratio:16/9;background:var(--navy);border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;border:10px solid #fff;box-shadow:0 20px 44px rgba(0,0,0,.18)}
+.video iframe,.video video{width:100%;height:100%;border:0;display:block;background:#000}
+.video .ph{color:#d6dfe8;text-align:center}
+.video .ph .btn{border-color:#fff;color:#fff;margin-top:14px}
+
+/* cv */
+.cvbox{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.cvbox p{color:var(--muted);margin-bottom:24px}
+.cvframe{border-radius:12px;overflow:hidden;height:760px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.14);border:1px solid var(--line)}
+.cvframe iframe{width:100%;height:100%;border:0}
+
+/* sobremesa / contacto */
+.contact{background:var(--tomato);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.contact .course{color:var(--mustard)}
+.contact h2{color:#fff;margin-bottom:14px}
+.contact p{color:#ffe3d8}
+.links a{display:flex;justify-content:space-between;align-items:center;background:var(--paper);color:var(--ink);border-radius:14px;padding:18px 22px;margin-bottom:12px;text-decoration:none;font-weight:600;box-shadow:0 6px 0 var(--tomato2);transition:.15s}
+.links a:hover{transform:translateY(-2px)}
+.links a small{color:var(--muted);font-weight:400}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:26px 0}
+
+@media (max-width:880px){
+  nav{display:none}
+  .hero .wrap,.about,.oven,.cvbox,.contact .wrap{grid-template-columns:1fr}
+  .card{padding:40px 26px 30px}
+  .polaroid{max-width:300px;margin-top:20px}
+  .polaroid .sticker{right:-10px}
+  .jars{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .jar .label b{font-size:.9rem}
+  .meta{grid-template-columns:1fr 1fr 1fr;font-size:.8rem}
+  .notebook{padding:34px 22px 18px 74px}
+  .oven{padding:40px 26px}
+  .cvframe{height:520px}
+  section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="#inicio">Lucía <span>Hernández</span></a>
+  <nav><a href="#sobre-mi"><b>entrante</b>Sobre mí</a><a href="#receta"><b>principal</b>Mi receta</a><a href="#videocv"><b>postre</b>Vídeo</a><a href="#cv"><b>la carta</b>CV</a><a href="#contacto"><b>sobremesa</b>Contacto</a></nav>
+</div></header>
+
+<section class="hero gingham" id="inicio"><div class="wrap">
+  <div class="card">
+    <div class="ribbon">Ingeniería y Sistemas de Datos · ETSIT-UPM</div>
+    <h1>Lucía <em>Hernández Casado</em></h1>
+    <p class="slogan">Que respondan los datos. <span>Que decidan las personas.</span></p>
+    <div class="meta">
+      <div><b>Desde 2023</b>en la ETSIT-UPM</div>
+      <div><b>3.º curso</b>del grado</div>
+      <div><b>Busco</b>prácticas en datos</div>
+    </div>
+    <div class="btns">
+      <a class="btn fill" href="assets/CV-LucíaHdez.pdf" download>Descargar CV</a>
+      <a class="btn" href="assets/videocv.mp4">Ver videocurrículum</a>
+    </div>
+  </div>
+  <div class="polaroid">
+    <img src="assets/foto-Linkedin.jpg" alt="Foto de Lucía Hernández Casado">
+    <div class="cap">¡hola! soy Lucía</div>
+    <span class="sticker">100 % casero</span>
+  </div>
+</div></section>
+
+<section id="sobre-mi"><div class="wrap">
+  <div class="course">de entrante…</div>
+  <h2>Sobre mí</h2>
+  <div class="about">
+    <div>
+      <p>Estudio tercero del <b>Grado en Ingeniería y Sistemas de Datos</b> en la ETSIT de la Universidad Politécnica de Madrid. Me gusta que los datos sirvan para resolver problemas de personas reales.</p>
+      <p>Ahora soy <b>becaria en la Oficina Internacional</b> de la ETSIT. Preparo informes estadísticos de prácticas y movilidad y mejoro la accesibilidad de la web de Internacional.</p>
+      <p>Antes fui <b>becaria de colaboración</b> en un Proyecto de Innovación Educativa de la UPM, donde organizamos el trabajo con Scrum y ayudé a coordinar un congreso internacional.</p>
+      <p>Tengo el <b>C1 Advanced de Cambridge</b> y pasé el curso 2021-22 en un instituto de Tennessee, en Estados Unidos.</p>
+      <div class="kitchen"><span class="hand">y fuera de clase…</span>Me encanta cocinar. Y no es tan distinto de trabajar con datos: buenos ingredientes, pasos claros y alguien que lo pruebe antes de servirlo.</div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>3.º</b><span>curso de Ingeniería y Sistemas de Datos</span></div>
+      <div class="fact"><b>2</b><span>becas en la ETSIT-UPM</span></div>
+      <div class="fact"><b>C1</b><span>de inglés, Cambridge Advanced</span></div>
+      <div class="fact"><b>1 año</b><span>de instituto en Estados Unidos</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="recipe-sec" id="receta"><div class="wrap">
+  <div class="course">de principal…</div>
+  <h2>Mi receta para trabajar con datos</h2>
+  <div class="jars">
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>Python</b><small>pandas, NumPy, scikit-learn</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>SQL</b><small>consultas</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>MongoDB</b><small>agregaciones</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>Excel</b><small>tablas dinámicas</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>Jupyter</b><small>notebooks</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>Scrum</b><small>una pizca</small></div></div></div>
+    <div class="jar"><div class="lid"></div><div class="body"><div class="label"><b>Inglés</b><small>C1</small></div></div></div>
+  </div>
+  <div class="notebook">
+    <h3>Preparación</h3>
+    <ol class="steps">
+      <li><b>Entender el dato</b><span>Antes de cocinar, mira qué tienes en la nevera. Antes de automatizar, entiendo de dónde viene cada dato y qué pregunta tiene que responder.</span></li>
+      <li><b>Construir la herramienta</b><span>Seguir los pasos con orden. Con Python y pandas cruzo los datos y aplico las mismas reglas a todos los casos.</span></li>
+      <li><b>Que decidan las personas</b><span>El plato lo prueba quien se lo va a comer. El resultado es una propuesta clara que revisa y valida quien tiene que decidir.</span></li>
+    </ol>
+  </div>
+  <div class="oven">
+    <span class="sticker">en el horno</span>
+    <div>
+      <div class="hand">Lo que estoy cocinando ahora…</div>
+      <h3>¿Quién se va a dónde?</h3>
+    </div>
+    <div>
+      <p>Cada convocatoria Erasmus, la Oficina Internacional tiene que cruzar cientos de solicitudes con las plazas de cada universidad.</p>
+      <p>Estoy desarrollando en Python una herramienta que cruza esos datos y aplica las mismas reglas a todos. La oficina recibe una propuesta y es quien la revisa y decide.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="videocv"><div class="wrap">
+  <div class="course">de postre…</div>
+  <h2>Mi videocurrículum</h2>
+  <div class="video" id="video-box"></div>
+</div></section>
+
+<section id="cv" style="padding-top:20px"><div class="wrap">
+  <div class="course">y la carta completa…</div>
+  <h2>Currículum</h2>
+  <div class="cvbox">
+    <div>
+      <p>Mi formación, experiencia e idiomas en una página. Puedes verlo aquí o descargarlo en PDF.</p>
+      <a class="btn fill" href="assets/CV-LucíaHdez.pdf" download>Descargar CV en PDF</a>
+    </div>
+    <div class="cvframe"><iframe src="assets/CV-LucíaHdez.pdf#view=FitH" title="Currículum de Lucía Hernández Casado"></iframe></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+  <div>
+    <div class="course">para la sobremesa…</div>
+    <h2>¿Hablamos?</h2>
+    <p>Busco prácticas en análisis o ingeniería de datos, en Madrid o en remoto. Escríbeme por correo o por LinkedIn.</p>
+  </div>
+  <div class="links" id="links"></div>
+</div></section>
+<div class="gingham" style="height:44px"></div>
+<footer>© <span id="year"></span> Lucía Hernández Casado</footer>
+
+<script>
+(function(){
+  const L = document.getElementById('links');
+  const add = (href, label, sub) => L.insertAdjacentHTML('beforeend',
+    `<a href="${href}" target="_blank" rel="noopener"><span>${label}</span><small>${sub} ↗</small></a>`);
+  if (CONFIG.email) add('mailto:'+CONFIG.email, 'Correo', CONFIG.email);
+  if (CONFIG.linkedin) add(CONFIG.linkedin, 'LinkedIn', CONFIG.linkedin.replace(/^https?:\/\/(www\.)?/,''));
+  if (CONFIG.github) add(CONFIG.github, 'GitHub', CONFIG.github.replace(/^https?:\/\/(www\.)?/,''));
+
+  const box = document.getElementById('video-box'), v = (CONFIG.video||'').trim();
+  const yt = v.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
+  if (yt) box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="Videocurrículum" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  else if (/\.(mp4|webm|mov)(\?|$)/i.test(v)) box.innerHTML = `<video src="${v}" controls preload="metadata" playsinline></video>`;
+  else if (v) box.innerHTML = `<div class="ph"><p>Mi videocurrículum está alojado fuera de esta web.</p><a class="btn" href="${v}" target="_blank" rel="noopener">Ver videocurrículum</a></div>`;
+  else box.innerHTML = `<div class="ph"><p>Videocurrículum próximamente.</p></div>`;
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
